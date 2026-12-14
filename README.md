@@ -1,4 +1,4 @@
-# Black Friday Sales Analysis – Exploratory Data Analysis (EDA)
+# Exploratory Data Analysis (EDA)-Black Friday Sales Analysis 
 
 ## Project Overview
 
