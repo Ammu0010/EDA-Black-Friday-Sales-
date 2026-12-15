@@ -6,6 +6,8 @@ This project focuses on performing Exploratory Data Analysis (EDA) on the Black 
 
 The main objective is to understand customer purchasing behaviour, explore sales patterns, and identify meaningful insights through data analysis and visualization.
 
+This project was completed as part of my internship and gave me practical experience in Python-based data analysis and visualization.
+
 ## Business Problem
 
 Understanding customer purchasing behaviour is important for businesses to improve their sales strategies. This project explores Black Friday shopping data to understand how customer characteristics and product-related factors are associated with purchase patterns.
